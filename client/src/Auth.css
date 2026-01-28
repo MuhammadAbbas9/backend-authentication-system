@@ -1,0 +1,207 @@
+body {
+  background: #f5f8ff; /* soft light-blue background */
+  font-family: "Poppins", sans-serif;
+}
+
+/* Container */
+.container {
+  max-width: 400px;
+  margin: 60px auto;
+  padding: 30px 25px;
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}
+
+/* Heading */
+.heading {
+  text-align: center;
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 25px;
+  color: #000;
+}
+
+/* Form */
+.form {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Form Group */
+.form-group {
+  margin-bottom: 20px;
+}
+
+/* Labels */
+.label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #333;
+  font-size: 0.9rem;
+}
+
+/* Inputs */
+.input {
+  width: 100%;
+  padding: 12px 15px;
+  box-sizing: border-box;
+  border: 1px solid #ddd;
+  border-radius: 25px;
+  font-size: 0.9rem;
+  color: #333;
+  background-color: #f9f9f9;
+  transition: all 0.2s ease;
+}
+
+.input::placeholder {
+  color: #aaa;
+}
+
+.input:focus {
+  outline: none;
+  border-color: #007bff;
+  background-color: #fff;
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.15);
+}
+
+/* Submit Button */
+.submit-button {
+  background: linear-gradient(to right, #007bff, #0056d6);
+  color: #fff;
+  border: none;
+  border-radius: 25px;
+  padding: 12px 0;
+  width: 100%;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.submit-button:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+/* Link Text */
+.link-text {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 0.9rem;
+}
+
+.link-text a {
+  color: #007bff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.link-text a:hover {
+  text-decoration: underline;
+}
+
+/* Divider */
+.divider {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  margin: 20px 0;
+  color: #888;
+  font-size: 0.9rem;
+}
+
+.divider::before,
+.divider::after {
+  content: "";
+  flex: 1;
+  border-bottom: 1px solid #ddd;
+}
+
+.divider:not(:empty)::before {
+  margin-right: 0.75em;
+}
+
+.divider:not(:empty)::after {
+  margin-left: 0.75em;
+}
+
+/* Social Buttons Container */
+.social-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+/* Social Buttons */
+.social-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.social-btn:hover {
+  transform: translateY(-2px);
+}
+
+/* Social Button Colors */
+.social-btn.facebook {
+  background-color: #3b5998;
+}
+
+.social-btn.google {
+  background-color: #db4437;
+}
+
+.social-btn.twitter {
+  background-color: #1da1f2;
+}
+
+.otp-wrapper {
+  position: relative;
+}
+
+.otp-wrapper .input {
+  padding-right: 80px; /* adjust to fit your button width */
+}
+
+.otp-wrapper .otp-button {
+  position: absolute;
+  top: 50%;
+  right: 10px;
+  transform: translateY(-50%);
+  padding: 6px 14px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 20px; /* pill shape */
+  background: linear-gradient(to right, #007bff, #0056d6);
+  color: #fff;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.25s ease;
+}
+
+.otp-wrapper .otp-button:hover {
+  opacity: 0.9;
+  transform: translateY(-50%) scale(1.05);
+}
+
+.otp-wrapper .otp-button:active {
+  transform: translateY(-50%) scale(0.97);
+}
+
+.otp-wrapper .otp-button:disabled {
+  background: #b5c7e3;
+  cursor: not-allowed;
+  opacity: 1;
+}
